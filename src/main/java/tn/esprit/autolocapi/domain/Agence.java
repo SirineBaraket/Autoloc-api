@@ -6,6 +6,8 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
+import java.util.List;
+
 @Entity
 @Table(name = "agence")
 @Getter
@@ -20,4 +22,8 @@ public class Agence {
     private String ville;
     private String adresse;
     private int telephone;
+    @OneToMany(mappedBy = "agence",fetch = FetchType.LAZY)
+    private List<Vehicule> vehicules;
+    @OneToMany(mappedBy = "agence",fetch = FetchType.LAZY)
+    private List<Employe> employees;
 }

@@ -7,6 +7,8 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.time.LocalDate;
+import java.util.List;
+
 @Entity
 @Table(name = "client")
 @Getter
@@ -23,4 +25,6 @@ public class Client {
     private int telephone;
     private int numPermis;
     private LocalDate dateInscription;
+    @OneToMany(mappedBy = "client",fetch = FetchType.LAZY,cascade = CascadeType.PERSIST)
+    private List<Reservation> reservations;
 }

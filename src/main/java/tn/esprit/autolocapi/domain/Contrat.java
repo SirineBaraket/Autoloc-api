@@ -7,6 +7,8 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import java.time.LocalDate;
+import java.util.List;
+
 @Entity
 @Table(name = "contrat")
 @Getter
@@ -20,4 +22,8 @@ public class Contrat {
     private LocalDate dateSignature;
     private double montantTotal;
     private boolean valide;
+    @OneToOne(fetch = FetchType.LAZY)
+    private Reservation reservation;
+    @OneToMany(mappedBy = "contrat",fetch = FetchType.LAZY,cascade = CascadeType.ALL,orphanRemoval = true)
+    private List<Paiement> paiements;
 }
