@@ -15,7 +15,7 @@ import lombok.Setter;
 public class Employe {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int idEmploye;
+    private Long idEmploye;
     private String nom;
     private String prenom;
     @Enumerated(EnumType.STRING)

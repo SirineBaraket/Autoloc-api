@@ -18,7 +18,7 @@ import java.util.List;
 public class Contrat {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int idContrat;
+    private Long idContrat;
     private LocalDate dateSignature;
     private double montantTotal;
     private boolean valide;

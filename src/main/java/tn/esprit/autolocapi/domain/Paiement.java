@@ -16,7 +16,7 @@ import java.time.LocalDate;
 public class Paiement {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int idPaiement;
+    private Long idPaiement;
     private double montant;
     private LocalDate datePaiement;
     @Enumerated(EnumType.STRING)

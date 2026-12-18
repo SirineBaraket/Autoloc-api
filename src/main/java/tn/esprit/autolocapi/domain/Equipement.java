@@ -6,7 +6,6 @@ import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 
-import java.util.List;
 import java.util.Set;
 
 @Entity
@@ -18,7 +17,7 @@ import java.util.Set;
 public class Equipement {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int idEquipement;
+    private Long idEquipement;
     private String libelle;
     @ManyToMany(mappedBy = "equipements",fetch = FetchType.LAZY)
     private Set<Vehicule> vehicules;

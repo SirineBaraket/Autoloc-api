@@ -18,7 +18,7 @@ import java.util.List;
 public class Client {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int idClient;
+    private Long idClient;
     private String nom;
     private String prenom;
     private String email;

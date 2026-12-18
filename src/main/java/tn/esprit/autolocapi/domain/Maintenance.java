@@ -16,7 +16,7 @@ import java.time.LocalDate;
 public class Maintenance {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private int idMaintenance;
+    private Long idMaintenance;
     private LocalDate dateDebut;
     private LocalDate dateFin;
     private String description;
